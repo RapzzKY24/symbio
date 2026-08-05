@@ -26,7 +26,17 @@ export default function RootLayout() {
         <Stack.Screen name="register" />
         <Stack.Screen name="(tabs)" />
         <Stack.Screen name="listing/[id]" />
+        <Stack.Screen name="chat/[id]" />
         <Stack.Screen name="search" />
+        <Stack.Screen name="publish" />
+        <Stack.Screen name="notifications" />
+        <Stack.Screen name="my-listings" />
+        <Stack.Screen name="transaction-request" />
+        <Stack.Screen name="request-detail" />
+        <Stack.Screen name="ai-matching" />
+        <Stack.Screen name="impact" />
+        <Stack.Screen name="analytics" />
+        <Stack.Screen name="map" />
       </Stack>
     </SafeAreaProvider>
   );
