@@ -24,6 +24,9 @@ export default function RootLayout() {
         <Stack.Screen name="onboarding/index" />
         <Stack.Screen name="login" />
         <Stack.Screen name="register" />
+        <Stack.Screen name="(tabs)" />
+        <Stack.Screen name="listing/[id]" />
+        <Stack.Screen name="search" />
       </Stack>
     </SafeAreaProvider>
   );

@@ -12,11 +12,11 @@ import {
 } from "./types";
 
 export const categories: Category[] = [
-  { id: "c1", name: "Plastik", icon: "recycle" },
+  { id: "c1", name: "Plastik", icon: "refresh-circle" },
   { id: "c2", name: "Logam", icon: "hammer" },
-  { id: "c3", name: "Kertas", icon: "file-text" },
-  { id: "c4", name: "B3", icon: "alert-triangle" },
-  { id: "c5", name: "Elektronik", icon: "cpu" },
+  { id: "c3", name: "Kertas", icon: "document-text" },
+  { id: "c4", name: "B3", icon: "warning" },
+  { id: "c5", name: "Elektronik", icon: "hardware-chip" },
 ];
 
 const IMG = {
