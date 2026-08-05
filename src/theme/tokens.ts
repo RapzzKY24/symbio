@@ -1,0 +1,108 @@
+export const colors = {
+  primary: "#2E7D32",
+  primaryDark: "#1B5E20",
+  primarySoft: "#E8F3E9",
+  accent: "#0EA472",
+  accentSoft: "#E3F5EC",
+  bg: "#FFFFFF",
+  white: "#FFFFFF",
+  surface: "#F4F7F4",
+  border: "#E7EEE8",
+  chipBg: "#EFF5F0",
+  textPrimary: "#16241C",
+  textSecondary: "#5C6B62",
+  textMuted: "#96A39B",
+  tabShadow: "#0E2A1E24",
+  shadowCard: "#0E2A1E0F",
+  shadowBtn: "#2E7D3238",
+  heroTag: "#E2F2E4",
+  iconBadgeBg: "#FFFFFFE6",
+  inactiveDot: "#DBE4DD",
+  danger: "#E5484D",
+  dangerSoft: "#FDECEC",
+  statusAmber: "#F59E0B",
+  statusSoft: "#FDF3E3",
+  statusText: "#B45309",
+  chatBubbleOut: "#DCF8C6",
+  chatThread: "#F1F6F1",
+  chatDatePill: "#E2EBE2",
+  selectedRow: "#F2F8F2",
+  levelChip: "#FFF8E7",
+  mapBg: "#E7EFE4",
+  mapWater: "#BFDCF0",
+  mapPark: "#CFE8CF",
+  mapStreet: "#A8B8A6",
+  gradientStart: "#2E7D32",
+  gradientEnd: "#0EA472",
+} as const;
+
+export const fonts = {
+  regular: "Inter_400Regular",
+  semibold: "Inter_600SemiBold",
+  bold: "Inter_700Bold",
+} as const;
+
+export const fontSize = {
+  xs: 10,
+  sm: 11,
+  md: 12,
+  lg: 13,
+  xl: 14,
+  xl2: 15,
+  xl3: 16,
+  xl4: 18,
+  xl5: 22,
+  xl6: 24,
+  xl7: 26,
+} as const;
+
+export const radii = {
+  xs: 6,
+  sm: 12,
+  md: 14,
+  lg: 16,
+  xl: 18,
+  xl2: 20,
+  xl3: 22,
+  xl4: 26,
+  pill: 9999,
+} as const;
+
+export const spacing = {
+  xs: 4,
+  sm: 6,
+  md: 8,
+  lg: 10,
+  xl: 12,
+  xl2: 14,
+  xl3: 16,
+  xl4: 18,
+  xl5: 20,
+  xl6: 22,
+  xl7: 24,
+  xl8: 28,
+} as const;
+
+export const shadow = {
+  card: {
+    shadowColor: "#0E2A1E",
+    shadowOffset: { width: 0, height: 3 },
+    shadowOpacity: 0.06,
+    shadowRadius: 10,
+    elevation: 2,
+  },
+  button: {
+    shadowColor: "#2E7D32",
+    shadowOffset: { width: 0, height: 6 },
+    shadowOpacity: 0.22,
+    shadowRadius: 16,
+    elevation: 4,
+  },
+  tab: {
+    shadowColor: "#0E2A1E",
+    shadowOffset: { width: 0, height: 6 },
+    shadowOpacity: 0.14,
+    shadowRadius: 24,
+    elevation: 6,
+  },
+} as const;
