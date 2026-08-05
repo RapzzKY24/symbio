@@ -13,6 +13,7 @@ export default function Home() {
 
   return (
     <View style={styles.screen}>
+      <StatusBar />
       <ScrollView contentContainerStyle={styles.wrapper}>
         <View style={styles.header}>
           <Logo size={36} />
