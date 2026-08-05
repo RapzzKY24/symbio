@@ -36,7 +36,7 @@ export default function Discover() {
       </View>
       <View style={styles.grid}>
         {discoverListings.map((listing) => (
-          <ListingCard key={listing.id} listing={listing} onPress={() => router.push(`/listing/${listing.id}` as Parameters<typeof router.push>[0])} />
+          <ListingCard key={listing.id} listing={listing} fillContainer onPress={() => router.push(`/listing/${listing.id}` as Parameters<typeof router.push>[0])} />
         ))}
       </View>
     </ScrollView>
