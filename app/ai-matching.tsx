@@ -78,5 +78,5 @@ const styles = StyleSheet.create({
   sectionTitle: { fontFamily: fonts.bold, fontSize: fontSize.xl3, color: colors.textPrimary },
   list: { gap: spacing.xl },
   updated: { flexDirection: "row", alignItems: "center", justifyContent: "center", gap: spacing.sm },
-  updatedText: { fontFamily: fonts.regular, fontSize: spacing.xl, color: colors.textMuted },
+  updatedText: { fontFamily: fonts.regular, fontSize: fontSize.xl, color: colors.textMuted },
 });
