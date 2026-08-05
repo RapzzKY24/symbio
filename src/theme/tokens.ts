@@ -65,6 +65,7 @@ export const radii = {
   xl2: 20,
   xl3: 22,
   xl4: 26,
+  xl5: 28,
   pill: 9999,
 } as const;
 
